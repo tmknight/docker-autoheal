@@ -18,6 +18,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/).
 - Bump `rust` to 1.100
 - Bump dependencies as available/required
 
+### Removed
+
+- Unused dependency `futures`
+
 ## 0.14.1
 
 ### Changed
