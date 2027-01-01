@@ -19,12 +19,6 @@ serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
 tokio = { version = "1", features = ["full"] }
 
-[target.x86_64-unknown-linux-musl.dependencies]
-
-[target.aarch64-unknown-linux-musl.dependencies]
-
-[target.aarch64-unknown-linux-gnu.dependencies]
-
 [[bin]]
 name = "docker-autoheal"
 bench = true
